@@ -13,10 +13,6 @@ assertions it derived, the concrete filesystem Evidence it matched in a director
 snapshot, the catalog and policy digests, and the Decision — bound under one
 SHA-256 digest that anyone can re-verify without running anything.
 
-Aiming for 105,000 GitHub stars is an ambition, not a claim: stars are popularity,
-not correctness. The useful target is a verifiable artifact a reviewer or CI job
-can refuse.
-
 ## What makes it different
 
 | Existing approach | What it gives you | What is missing |
